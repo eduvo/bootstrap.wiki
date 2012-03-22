@@ -1,8 +1,11 @@
 Tentative roadmap with no specific dates attached yet shown below. For more up-to-date information on release dates for these versions, please refer to "the Issues Milestones":https://github.com/twitter/bootstrap/issues/milestones.
 
 |_. VERSION |_. DESCRIPTION |
-| 2.2.0 | Refactor and add subnav, add Growl notifications, bugfixes |
-| 2.1.0 | Massive bugfix and refinements after initial 2.0 release |
+| 2.2.0 | Small feature release with expected bug/docs fixes |
+| 2.1.0 | Small feature release with expected bug/docs fixes |
+| 2.0.3 | More bugs and docs fixes |
+| 2.0.2 | Massive bugfix and introduce small new features |
+| 2.0.1 | Initial bugfix and refinements after 2.0 release |
 | 2.0.0 | Responsive stylesheet, docs overhaul, new components, etc |
 | 1.5.0 | _Previously "HTML5 rewrite". Dropped from roadmap as more HTML5 features will come with 2.0._ |
 | 1.4.0 | Bugfix mania and dropdown buttons |
