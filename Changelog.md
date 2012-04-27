@@ -1,4 +1,4 @@
-## 2.0.3
+## 2.0.3 (April 24, 2012)
 
 Running makefile now require JSHint and Recess.
 
@@ -80,7 +80,7 @@ Running makefile now require JSHint and Recess.
 - Updated the Kippt screenshot on the homepage to reflect their recent responsive redesign and upgrade to 2.0.2.
 
 
-## 2.0.2
+## 2.0.2 (March 12, 2012)
 
 Overview of docs changes, bugfixes, and new features.
 
@@ -125,7 +125,8 @@ Overview of docs changes, bugfixes, and new features.
 
 For a full issue-by-issue rundown of the release, check out the now closed [2.0.2 milestone on GitHub](https://github.com/twitter/bootstrap/issues?sort=created&direction=desc&state=closed&page=1&milestone=9)
 
-## v2.0.1
+## v2.0.1 (February 17, 2012)
+
 Overview of changes:
 
 - Previously the docs called for use of `.control-label` in the examples, but the CSS didn't make clear use of it. This class is required for horizontal forms and has been reflected in the CSS.
@@ -140,7 +141,7 @@ Overview of changes:
 
 For full list of changes, see the now closed [v2.0.1 milestone](https://github.com/twitter/bootstrap/issues?milestone=8&state=closed).
 
-## v2.0.0
+## v2.0.0 (January 28, 2012)
 Complete rewrite of the library. For full details, head to the upgrading doc at http://twitter.github.com/bootstrap/upgrading.html.
 
 ## v1.4.0
