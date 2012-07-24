@@ -6,5 +6,6 @@
  + [[Changelog]]
  + [[Roadmap]]
  + [[License]]
+ + [[Translations]]
 
 For more info, be sure to checkout out the official documentation for bootstrap [http://twitter.github.com/bootstrap]().
