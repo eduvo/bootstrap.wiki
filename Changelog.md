@@ -1,7 +1,26 @@
+## 2.1.0 (August 20, 2012)
+
+### Key changes
+
+* Submenu support on dropdowns
+* Affix JavaScript plugin
+* Block level buttons
+* State classes on table rows
+* Improved disabled states on navs and dropdowns
+* The navbar component is now white by default, with an optional class to darken it
+* Improved prepended and appended inputs
+* New base font-size and line-height
+* Added variable for navbar collapse trigger point
+* Fluid grid offsets
+* Fluid grid system variables are no longer fixed percentages
+* Removed LESS docs page
+
+For full set of changes, see the completed milestone: https://github.com/twitter/bootstrap/issues?milestone=7&page=1&state=closed
+
 ## 2.0.4 (June 1, 2012) 
 
 
-## Docs
+### Docs
 
 - Added `type="button"` to all dismiss buttons in alerts and modals  to avoid a bug in which they prevent their parent's `form` from properly submitting.
 - Added simple documentation to Base CSS for `.lead`.
@@ -10,7 +29,7 @@
 - Reformatted the LESS docs page to prevent terrible table displays at smaller grid sizes.
 - Miscellaneous typos and tweaks.
 
-## CSS
+### CSS
 
 - Refactored forms.less to make our selectors more specific for fewer overrides and less code. Instead of a generic `input` selector and various resets, we target each type of input like `input[type="text"]`, `input[type="password"]`, etc.
 - Form field state (e.g., success or error) now applies to checkbox and radio labels.
