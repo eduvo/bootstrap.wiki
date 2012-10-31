@@ -1,3 +1,8 @@
+## 2.2.1 (October 30, 2012)
+
+Hotfix release to address the carousel bug reports.
+
+
 ## 2.2.0 (October 29, 2012)
 
 ### tl;dr
