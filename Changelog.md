@@ -155,7 +155,7 @@ Running makefile now require JSHint and Recess.
 
 ### Documentation and repo
 
-- Combined badges and labels into a single LESS file, badges-labels.less, to reduce repeated CSS.
+- Combined badges and labels into a single LESS file, labels-badges.less, to reduce repeated CSS.
 - Separated responsive features into multiple files. We now have a file for each grouping of media queries (tablets and down, tablets to desktops, and large desktops). Additionally, the visible/hidden utility classes and the responsive navbar are in their own files. The output is the same in the compiled CSS, but this should give folks a bit more flexibility.
 - Added a new CSS Tests page in the docs (not in the top nav) for better testing of edge cases and extending the use of standard components.
 - Removed the bootstrap.zip file from the repo and the make process for faster building and a lighter repo. From now on, the zip will only be in the documentation branch.
