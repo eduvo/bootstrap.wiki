@@ -1,8 +1,11 @@
 Tentative roadmap with no specific dates attached yet shown below. For more up-to-date information on release dates for these versions, please refer to "the Issues Milestones":https://github.com/twitter/bootstrap/issues/milestones.
 
 |_. VERSION |_. DESCRIPTION |
-| 2.3.0 | Carousel overhaul |
-| 2.2.0 | Modals overhaul |
+| 3.0.0 | _Still working this out..._ |
+| 2.2.3 | General JS bugfix release |
+| 2.2.2 | General CSS bugfix release |
+| 2.2.1 | Carousel hotfix |
+| 2.2.0 | More templates, media component, improved type scale, and bugfixes. |
 | 2.1.1 | Bugfixes for 2.1.0 |
 | 2.1.0 | Affix, navbar, submenus, and more |
 | 2.0.4 | More bugs and docs fixes |
