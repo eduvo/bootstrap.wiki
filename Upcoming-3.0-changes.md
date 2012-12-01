@@ -1,0 +1,22 @@
+While our last major version bump (2.0) was a complete rewrite of the docs, CSS, and JavaScript, the move to 3.0 is not quite as ambitious. This is an ongoing document to identify the changes we'll be making along the way.
+
+### Docs
+- **Consolidated the Scaffolding and Base CSS pages into a new CSS page.** Helps simplify where to find CSS-related things and removes a bunch of overhead in the docs.
+
+### Global CSS
+- **All variables now use dashes** instead of camelCase. For example, it's now `@body-background` instead of `@bodyBackground`.
+- **Responsive CSS is no longer separate.** All responsive features are now compiled into the core `bootstrap.css` file. Separate files are no longer required, and have thus been removed.
+- **Removed all color variables** (e.g., `@blue`, `@orange`, etc). New, more meaningful variables are on their way (such as `@state-warning-text`).
+
+### Layout and grid system
+- **Dropped all things fluid.** We removed the fluid grid system, fluid container, and fluid layout.
+- **Overhauled default grid system.** Now uses percentage widths, padding, and `box-sizing: border-box` instead of pixel widths and margins. Nesting and offsets remain the same.
+- Removed dedicated table grid system classes.
+- `.container` now uses `max-width` instead of `width`. Helps resolve some issues with containers in components like navbars.
+
+### Type
+- Dropped the `@altFontFamily` variable.
+
+### Thumbnails
+- **Dropped the `.thumbnails` meta component.** Instead of special HTML and CSS for grid sizing, just use the grid system itself.
+- Individual `.thumbnail` styles are still available, but for sizing, require a parent with a set `width` (e.g., grid columns).
