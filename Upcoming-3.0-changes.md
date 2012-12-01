@@ -10,6 +10,7 @@ While our last major version bump (2.0) was a complete rewrite of the docs, CSS,
 - **Responsive CSS is no longer separate.** All responsive features are now compiled into the core `bootstrap.css` file. Separate files are no longer required, and have thus been removed.
 - **Removed all color variables** (e.g., `@blue`, `@orange`, etc). New, more meaningful variables are on their way (such as `@state-warning-text`).
 - **Removed `.border-radius()` and `.border-*-*-radius` mixins.** As only Android 2.1, iOS 3.2, and older desktop browsers [require a prefixed version](http://caniuse.com/#feat=border-radius), we've removed the base mixin. Since we no longer require prefixes for independent corners, we've dropped those mixins as well. Mixins for a single side, however, are still in use.
+- **Removed layouts.less.** Since it only held styles `.container` and `.container-fluid`, and the fluid container has been removed (see next section), we move the default `.container` styles to `grid.less`.
 
 ### Layout and grid system
 - **Dropped all things fluid.** We removed the fluid grid system, fluid container, and fluid layout.
