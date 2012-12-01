@@ -4,7 +4,7 @@ While our last major version bump (2.0) was a complete rewrite of the docs, CSS,
 - **Consolidated the Scaffolding and Base CSS pages into a new CSS page.** Helps simplify where to find CSS-related things and removes a bunch of overhead in the docs.
 
 ### Global CSS
-- **Dropped support for IE7.** Removed all `*` hacks, such as `*zoom: 1;` and other IE7-specific lines of CSS.
+- **Dropped support for IE7.** Removed all `*` hacks, such as `*zoom: 1;`, and other IE7-specific lines of CSS.
 - **Dropped support for Firefox 3.6.** Removed `-moz-box-shadow` instances and button inner padding hacks.
 - **All variables now use dashes** instead of camelCase. For example, it's now `@body-background` instead of `@bodyBackground`.
 - **Responsive CSS is no longer separate.** All responsive features are now compiled into the core `bootstrap.css` file. Separate files are no longer required, and have thus been removed.
