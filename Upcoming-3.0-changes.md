@@ -6,7 +6,6 @@ While our last major version bump (2.0) was a complete rewrite of the docs, CSS,
 - **Consolidated the Scaffolding and Base CSS pages into a new CSS page.** Helps simplify where to find CSS-related things and removes a bunch of overhead in the docs.
 - ❑ Add full gallery showcase page to expand on homepage highlights.
 - ❑ Add variables to dictate page titles for docs pages (rather than abstract from file name). Would improve capitalization, enable more accurate titles, etc.
-- ❑ 
 
 ### Global CSS
 - **Dropped support for IE7.** Removed all `*` hacks, such as `*zoom: 1;`, and other IE7-specific lines of CSS.
