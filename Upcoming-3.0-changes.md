@@ -3,6 +3,7 @@ While our last major version bump (2.0) was a complete rewrite of the docs, CSS,
 **Note: ❑ indicates incomplete tasks.**
 
 ### Docs
+- **Removed all i18n tags from Mustache templates.** No more `{{_i}}` and `{{/i}}` in the docs templates, just raw HTML.
 - **Consolidated the Scaffolding and Base CSS pages into a new CSS page.** Helps simplify where to find CSS-related things and removes a bunch of overhead in the docs.
 - ❑ Add full gallery showcase page to expand on homepage highlights.
 - ❑ Add variables to dictate page titles for docs pages (rather than abstract from file name). Would improve capitalization, enable more accurate titles, etc.
