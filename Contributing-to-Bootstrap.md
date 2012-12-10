@@ -1,4 +1,9 @@
+<br>
+
+### Heads up!
 **This page has been deprecated in favor of [the Contributing guidelines](https://github.com/twitter/bootstrap/blob/master/CONTRIBUTING.md) in the repo.**
+
+<br>
 
 Recommendations and requirements for how to best contribute to Bootstrap. We strive to obey these as best as possible, though we may drift as development continues in our primary development branches. As always, thanks for contributing--we hope these guidelines make it easier and shed some light on our approach and processes.
 
