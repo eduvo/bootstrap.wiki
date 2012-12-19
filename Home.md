@@ -8,4 +8,4 @@
  + [[License]]
  + [[Translations]]
 
-For more info, be sure to checkout out the official documentation for bootstrap [http://twitter.github.com/bootstrap]().
+For more info, be sure to checkout out the official documentation for bootstrap [http://twitter.github.com/bootstrap](http://twitter.github.com/bootstrap).
