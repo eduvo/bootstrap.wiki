@@ -16,6 +16,7 @@ While our last major version bump (2.0) was a complete rewrite of the docs, CSS,
 - **Removed all color variables** (e.g., `@blue`, `@orange`, etc). New, more meaningful variables are on their way (such as `@state-warning-text`).
 - **Removed `.border-radius()` and `.border-*-*-radius` mixins.** As only Android 2.1, iOS 3.2, and older desktop browsers [require a prefixed version](http://caniuse.com/#feat=border-radius), we've removed the base mixin. Since we no longer require prefixes for independent corners, we've dropped those mixins as well. Mixins for a single side, however, are still in use.
 - **Removed layouts.less.** Since it only held styles `.container` and `.container-fluid`, and the fluid container has been removed (see next section), we move the default `.container` styles to `grid.less`.
+- **Changed name of clearfix mixin.** Mixin itself is now `.clear_float()` and class is `.clearfix`. Currently Less doesn't support using a class with the same name as the mixin, thus the change to support the "no classes in mixins.less" attitude.
 - ❑ Standardize use of `.*-important` and `.*-danger` classes. Includes buttons, labels, badges, text, alerts. and progress bars.
 - ❑ Update clearfix docs to reflect CSS changes.
 
