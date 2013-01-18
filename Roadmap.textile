@@ -2,6 +2,7 @@ Tentative roadmap with no specific dates attached yet shown below. For more up-t
 
 |_. VERSION |_. DESCRIPTION |
 | 3.0.0 | Mobile-first overhaul of all the things. |
+| 2.3.1 | Potential general bugfix release. |
 | 2.3.0 | Carousel indicators, improved tooltip insertion options, new examples, and more. |
 | 2.2.2 | General CSS bugfix release |
 | 2.2.1 | Carousel hotfix |
