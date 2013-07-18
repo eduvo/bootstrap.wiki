@@ -1,1 +1,0 @@
-Please see the [#6342](https://github.com/twitter/bootstrap/pull/6342) pull request for the latest on v3.
