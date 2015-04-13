@@ -28,5 +28,5 @@ If there is dependency between branchs and you need the results from other branc
   + The final compiled css codes we need is the override part only.
   + We need to handle all the states of interactive items(links, tabs, buttons) even designer didn't provide the style of it.
 
-  + Our products need support at least IE9+.  Better not to use filter property or other non standard properties.  http://caniuse.com/#feat=css-filters
+  + Our products need support at least IE9+.  Better not to use filter or other non standard properties.  http://caniuse.com/#feat=css-filters
   
